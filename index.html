@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QR Payment</title>
+</head>
+<body>
+  <h2>Complete Payment</h2>
+  <button onclick="pay()">Pay Now</button>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+
+    function pay() {
+      // Redirect to backend payment endpoint
+      window.location.href = "http://YOUR_SERVER:5000/pay?id=" + id;
+    }
+  </script>
+</body>
+</html>
